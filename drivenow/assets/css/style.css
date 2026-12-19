@@ -1,0 +1,21 @@
+/* ธีม DriveNow */
+:root { --navy:#101D36; --blue:#2563EB; --bg:#F5F7FB; --accent:#F59E0B; }
+body { font-family:'Kanit',sans-serif; background:var(--bg); color:#1f2937; }
+.navbar-dn { background:var(--navy); }
+.navbar-dn .navbar-brand { color:#fff; font-weight:700; } .navbar-dn .navbar-brand span { color:var(--accent); }
+.navbar-dn .nav-link { color:#cbd5e1; } .navbar-dn .nav-link:hover { color:#fff; }
+.btn-dn { background:var(--blue); color:#fff; border:0; } .btn-dn:hover { background:#1d4ed8; color:#fff; }
+.btn-accent { background:var(--accent); color:#111; border:0; font-weight:600; }
+.hero { background:linear-gradient(135deg,var(--navy),#1e3a8a); color:#fff; padding:96px 0; }
+.card-car { border:0; border-radius:16px; box-shadow:0 6px 20px rgba(16,29,54,.08); transition:.2s; }
+.card-car:hover { transform:translateY(-4px); }
+.price { color:var(--blue); font-weight:700; font-size:1.25rem; }
+.auth-box { max-width:440px; margin:60px auto; background:#fff; border-radius:16px; padding:32px; box-shadow:0 6px 20px rgba(16,29,54,.1); }
+.demo-banner { background:var(--accent); color:#111; text-align:center; font-size:.85rem; padding:4px; }
+.car-image { height:210px; object-fit:cover; background:#e5e7eb; }
+.page-header { background:linear-gradient(135deg,var(--navy),#1e3a8a); color:#fff; padding:56px 0; }
+.filter-bar { background:#fff; border-radius:14px; padding:16px; box-shadow:0 4px 16px rgba(16,29,54,.07); }
+.detail-image { width:100%; height:420px; object-fit:cover; border-radius:16px; background:#e5e7eb; }
+.booking-summary { background:#fff; border-radius:16px; box-shadow:0 6px 20px rgba(16,29,54,.08); padding:24px; }
+.status-badge { border-radius:999px; padding:5px 10px; font-size:.82rem; }
+.table-wrap { background:#fff; border-radius:16px; padding:20px; box-shadow:0 6px 20px rgba(16,29,54,.07); }

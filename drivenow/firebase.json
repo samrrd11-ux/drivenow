@@ -1,0 +1,5 @@
+{
+  "hosting": { "public": ".", "ignore": ["firebase.json","functions/**","scripts/**","**/.*","**/node_modules/**","serviceAccount*.json","**/serviceAccount*.json"] },
+  "firestore": { "rules": "firestore.rules", "indexes": "firestore.indexes.json" },
+  "functions": [{ "source": "functions", "codebase": "default" }]
+}
