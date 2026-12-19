@@ -1,0 +1,6 @@
+functions/
+scripts/
+node_modules/
+.firebase/
+serviceAccount*.json
+**/serviceAccount*.json
